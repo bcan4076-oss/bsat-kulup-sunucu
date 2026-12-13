@@ -1,0 +1,4 @@
+total 4.0K
+-rw-r--r-- 1 bcan4 bcan4 481 Dec 13 12:23 kulup-2026-12-13.tar.gz
+srv/kulup/
+srv/kulup/index.html
