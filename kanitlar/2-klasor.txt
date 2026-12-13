@@ -1,0 +1,2 @@
+drwxrwxr-x 2 bcan4 kulup 4096 Dec 13 11:43 /srv/kulup
+kulup:x:1001:bcan4
